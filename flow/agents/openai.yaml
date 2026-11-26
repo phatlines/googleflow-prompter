@@ -1,0 +1,4 @@
+interface:
+  display_name: "/flow"
+  short_description: "Plan Google Flow (Veo) videos with prompts that keep characters consistent."
+  default_prompt: "Use $flow to turn my idea into a Google Flow shot plan with ready-to-paste prompts."

@@ -1,0 +1,21 @@
+# macOS / Windows / editor junk
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# logs, secrets, local settings
+*.log
+.env
+.env.*
+.claude/settings.local.json
+
+# your own video plans stay local
+my-plans/

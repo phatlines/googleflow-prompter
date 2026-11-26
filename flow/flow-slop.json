@@ -1,0 +1,536 @@
+{
+ "version": "1.1",
+ "note": "Word list for humanize.py. 'words' and 'phrases' are swapped automatically (only ones that are safe inside video prompts; an empty replace deletes). 'structures' are regexes that get flagged for a hand rewrite. Add words you always use to 'keep' so they are never touched. 'invisible' and 'typographic' list Unicode characters to strip or normalise. Edit freely.",
+ "keep": [],
+ "invisible": [
+  {
+   "cp": "U+200B",
+   "name": "ZERO WIDTH SPACE",
+   "action": "delete"
+  },
+  {
+   "cp": "U+200C",
+   "name": "ZERO WIDTH NON-JOINER",
+   "action": "delete"
+  },
+  {
+   "cp": "U+200D",
+   "name": "ZERO WIDTH JOINER",
+   "action": "delete"
+  },
+  {
+   "cp": "U+2060",
+   "name": "WORD JOINER",
+   "action": "delete"
+  },
+  {
+   "cp": "U+FEFF",
+   "name": "ZERO WIDTH NO-BREAK SPACE / BOM",
+   "action": "delete"
+  },
+  {
+   "cp": "U+00AD",
+   "name": "SOFT HYPHEN",
+   "action": "delete"
+  },
+  {
+   "cp": "U+180E",
+   "name": "MONGOLIAN VOWEL SEPARATOR",
+   "action": "delete"
+  },
+  {
+   "cp": "U+061C",
+   "name": "ARABIC LETTER MARK",
+   "action": "delete"
+  },
+  {
+   "cp": "U+200E",
+   "name": "LEFT-TO-RIGHT MARK",
+   "action": "delete"
+  },
+  {
+   "cp": "U+200F",
+   "name": "RIGHT-TO-LEFT MARK",
+   "action": "delete"
+  },
+  {
+   "cp": "U+E0000-U+E007F",
+   "name": "TAG CHARACTERS (invisible ASCII smuggling)",
+   "action": "delete"
+  },
+  {
+   "cp": "U+00A0",
+   "name": "NO-BREAK SPACE",
+   "action": "space"
+  },
+  {
+   "cp": "U+202F",
+   "name": "NARROW NO-BREAK SPACE",
+   "action": "space"
+  },
+  {
+   "cp": "U+2009",
+   "name": "THIN SPACE",
+   "action": "space"
+  },
+  {
+   "cp": "U+2007",
+   "name": "FIGURE SPACE",
+   "action": "space"
+  },
+  {
+   "cp": "U+2003",
+   "name": "EM SPACE",
+   "action": "space"
+  },
+  {
+   "cp": "U+2002",
+   "name": "EN SPACE",
+   "action": "space"
+  },
+  {
+   "cp": "U+2063",
+   "name": "INVISIBLE SEPARATOR",
+   "action": "delete"
+  }
+ ],
+ "typographic": [
+  {
+   "from": "—",
+   "name": "EM DASH",
+   "to": ", "
+  },
+  {
+   "from": "–",
+   "name": "EN DASH",
+   "to": "-"
+  },
+  {
+   "from": "‘",
+   "name": "LEFT SINGLE QUOTE",
+   "to": "'"
+  },
+  {
+   "from": "’",
+   "name": "RIGHT SINGLE QUOTE",
+   "to": "'"
+  },
+  {
+   "from": "“",
+   "name": "LEFT DOUBLE QUOTE",
+   "to": "\""
+  },
+  {
+   "from": "”",
+   "name": "RIGHT DOUBLE QUOTE",
+   "to": "\""
+  },
+  {
+   "from": "…",
+   "name": "HORIZONTAL ELLIPSIS",
+   "to": "..."
+  },
+  {
+   "from": "′",
+   "name": "PRIME",
+   "to": "'"
+  },
+  {
+   "from": "·",
+   "name": "MIDDLE DOT",
+   "to": "-"
+  },
+  {
+   "from": "•",
+   "name": "BULLET",
+   "to": "-"
+  },
+  {
+   "from": "→",
+   "name": "RIGHTWARDS ARROW",
+   "to": "->"
+  }
+ ],
+ "words": [
+  {
+   "find": "delve into",
+   "replace": "look at",
+   "family": "verbs"
+  },
+  {
+   "find": "delve",
+   "replace": "look",
+   "family": "verbs"
+  },
+  {
+   "find": "leverage",
+   "replace": "use",
+   "family": "verbs"
+  },
+  {
+   "find": "leveraging",
+   "replace": "using",
+   "family": "verbs"
+  },
+  {
+   "find": "utilize",
+   "replace": "use",
+   "family": "verbs"
+  },
+  {
+   "find": "utilizing",
+   "replace": "using",
+   "family": "verbs"
+  },
+  {
+   "find": "utilise",
+   "replace": "use",
+   "family": "verbs"
+  },
+  {
+   "find": "facilitate",
+   "replace": "help",
+   "family": "verbs"
+  },
+  {
+   "find": "embark on",
+   "replace": "start",
+   "family": "verbs"
+  },
+  {
+   "find": "showcasing",
+   "replace": "showing",
+   "family": "verbs"
+  },
+  {
+   "find": "moreover",
+   "replace": "also",
+   "family": "connectives"
+  },
+  {
+   "find": "furthermore",
+   "replace": "also",
+   "family": "connectives"
+  },
+  {
+   "find": "additionally",
+   "replace": "also",
+   "family": "connectives"
+  },
+  {
+   "find": "in order to",
+   "replace": "to",
+   "family": "connectives"
+  },
+  {
+   "find": "a myriad of",
+   "replace": "many",
+   "family": "adjectives"
+  },
+  {
+   "find": "myriad of",
+   "replace": "many",
+   "family": "adjectives"
+  },
+  {
+   "find": "plethora of",
+   "replace": "lots of",
+   "family": "nouns"
+  },
+  {
+   "find": "meticulously",
+   "replace": "carefully",
+   "family": "adjectives"
+  },
+  {
+   "find": "seamlessly",
+   "replace": "smoothly",
+   "family": "adjectives"
+  },
+  {
+   "find": "game-changer",
+   "replace": "big deal",
+   "family": "nouns"
+  },
+  {
+   "find": "game changer",
+   "replace": "big deal",
+   "family": "nouns"
+  },
+  {
+   "find": "secret sauce",
+   "replace": "trick",
+   "family": "nouns"
+  },
+  {
+   "find": "pivotal",
+   "replace": "key",
+   "family": "ai-tell"
+  },
+  {
+   "find": "crucial",
+   "replace": "key",
+   "family": "ai-tell"
+  },
+  {
+   "find": "foster",
+   "replace": "build",
+   "family": "ai-tell"
+  },
+  {
+   "find": "elevate",
+   "replace": "raise",
+   "family": "ai-tell"
+  },
+  {
+   "find": "empower",
+   "replace": "help",
+   "family": "ai-tell"
+  },
+  {
+   "find": "unleash",
+   "replace": "release",
+   "family": "ai-tell"
+  },
+  {
+   "find": "in the realm of",
+   "replace": "in",
+   "family": "ai-tell"
+  },
+  {
+   "find": "a testament to",
+   "replace": "proof of",
+   "family": "ai-tell"
+  },
+  {
+   "find": "cutting-edge",
+   "replace": "new",
+   "family": "ai-tell"
+  },
+  {
+   "find": "state-of-the-art",
+   "replace": "modern",
+   "family": "ai-tell"
+  },
+  {
+   "find": "ever-evolving",
+   "replace": "changing",
+   "family": "ai-tell"
+  },
+  {
+   "find": "tapestry",
+   "replace": "mix",
+   "family": "ai-tell"
+  }
+ ],
+ "phrases": [
+  {
+   "find": "it's worth noting that",
+   "replace": "",
+   "family": "openers"
+  },
+  {
+   "find": "it is worth noting that",
+   "replace": "",
+   "family": "openers"
+  },
+  {
+   "find": "it's important to note that",
+   "replace": "",
+   "family": "openers"
+  },
+  {
+   "find": "here's the thing",
+   "replace": "",
+   "family": "openers"
+  },
+  {
+   "find": "let's dive in",
+   "replace": "",
+   "family": "openers"
+  },
+  {
+   "find": "without further ado",
+   "replace": "",
+   "family": "openers"
+  },
+  {
+   "find": "buckle up",
+   "replace": "",
+   "family": "openers"
+  },
+  {
+   "find": "picture this",
+   "replace": "",
+   "family": "openers"
+  },
+  {
+   "find": "at the end of the day",
+   "replace": "",
+   "family": "closers"
+  },
+  {
+   "find": "let that sink in",
+   "replace": "",
+   "family": "closers"
+  },
+  {
+   "find": "in conclusion",
+   "replace": "",
+   "family": "closers"
+  },
+  {
+   "find": "great question",
+   "replace": "",
+   "family": "chat"
+  },
+  {
+   "find": "i hope this helps",
+   "replace": "",
+   "family": "chat"
+  },
+  {
+   "find": "happy to help",
+   "replace": "",
+   "family": "chat"
+  },
+  {
+   "find": "in today's fast-paced world",
+   "replace": "",
+   "family": "ai-tell"
+  },
+  {
+   "find": "in today's digital age",
+   "replace": "",
+   "family": "ai-tell"
+  },
+  {
+   "find": "it's no secret that",
+   "replace": "",
+   "family": "ai-tell"
+  },
+  {
+   "find": "dive deep into",
+   "replace": "look at",
+   "family": "ai-tell"
+  },
+  {
+   "find": "at its core",
+   "replace": "",
+   "family": "ai-tell"
+  },
+  {
+   "find": "when it comes to",
+   "replace": "for",
+   "family": "ai-tell"
+  }
+ ],
+ "structures": [
+  {
+   "id": "mood",
+   "regex": "(?i)\\b(?:stunning|breathtaking|captivating|mesmeri[sz]ing|ethereal|majestic|epic|awe-inspiring|enchanting|magical|vibrant|dreamy|gorgeous|amazing|incredible|visually striking|cinematic masterpiece)\\b",
+   "name": "Mood word the camera can't film",
+   "fix": "Swap for what's literally in frame: light source + direction, colour, texture, motion."
+  },
+  {
+   "id": "tags",
+   "regex": "(?i)\\b(?:8k|4k uhd|ultra[- ]?realistic|hyper[- ]?realistic|hyper[- ]?detailed|award[- ]winning|masterpiece|trending on artstation|best quality|octane render|unreal engine 5?)\\b",
+   "name": "Image-model tag soup",
+   "fix": "Veo ignores it or oversharpens. Name lens, light and film look instead."
+  },
+  {
+   "id": "nofail",
+   "regex": "(?i)\\bno (?:morphing|distortion|warping|deformation|glitch(?:es)?|bad hands|extra (?:fingers|limbs)|artifacts?|flicker(?:ing)?)\\b",
+   "name": "Naming the failure as a 'no' line",
+   "fix": "Doesn't stop it and can prime it. Delete; fix with slower motion, closer static camera, simpler action."
+  },
+  {
+   "id": "vaguecam",
+   "regex": "(?i)\\b(?:dynamic|sweeping|epic|cinematic) camera(?: movement| work| moves?)?\\b",
+   "name": "Vague camera",
+   "fix": "Name one move: static / slow push-in / dolly left / pan right / tracking alongside."
+  },
+  {
+   "id": "twocam",
+   "regex": "(?im)^\\s*\\**CAMERA\\**:.*\\b(?:push|pull[- ]back|dolly|pan|tilt|orbit|crane|zoom|tracking|truck|arc)\\b.*\\b(?:push|pull[- ]back|dolly|pan|tilt|orbit|crane|zoom|tracking|truck|arc)\\b",
+   "name": "More than one camera move in one shot",
+   "fix": "Keep one move. Split the shot or go static."
+  },
+  {
+   "id": "thens",
+   "regex": "(?i)\\bthen\\b[^.\\n]*\\bthen\\b[^.\\n]*\\bthen\\b",
+   "name": "Three+ 'then's in one beat",
+   "fix": "Too many actions for one clip. Split into separate shots."
+  },
+  {
+   "id": "text",
+   "regex": "(?i)\\b(?:sign|banner|screen|poster|label|shirt|note|headline)s? (?:that )?(?:reads?|says?|displays?)\\b",
+   "name": "Readable text in frame",
+   "fix": "Comes out garbled. Add it as an edit insert, or keep it out of focus."
+  },
+  {
+   "id": "contrast",
+   "regex": "(?i)\\b(?:it|this)(?:'s| is) not (?:just|only|about) [^.!?\\n]{2,60}[,.;] (?:it|this)(?:'s| is)\\b",
+   "name": "Set-up-and-flip contrast (\"it's not X, it's Y\")",
+   "fix": "Say Y on its own. The flip adds nothing."
+  },
+  {
+   "id": "selfref",
+   "regex": "(?i)\\bas an? (?:ai|assistant|language model)\\b",
+   "name": "The writer talks about being an AI",
+   "fix": "Cut the whole sentence."
+  },
+  {
+   "id": "chatfluff",
+   "regex": "(?i)\\b(?:let me know if you|feel free to|i'd be happy to|would you like me to)\\b",
+   "name": "Chat filler",
+   "fix": "Cut it, or end on the actual next step."
+  },
+  {
+   "id": "hype-emoji",
+   "regex": "[\\u2728\\U0001F525\\U0001F680\\U0001F4A1\\U0001F3AF\\U0001F4AF]",
+   "name": "Hype emoji (sparkles, fire, rocket, bulb, target, 100)",
+   "fix": "Remove it. The plan reads cleaner without."
+  },
+  {
+   "name": "Stacked hedges",
+   "regex": "(?i)\\b(?:may|might|could|can) (?:potentially|possibly|perhaps)\\b|\\bit(?:'s| is) worth (?:noting|mentioning)\\b",
+   "fix": "Pick one hedge, or state the claim plainly."
+  },
+  {
+   "name": "Conclusion opener",
+   "regex": "(?im)^\\s*(?:ultimately|overall|in summary|all in all|to sum up|in short|in the end)\\s*,",
+   "fix": "Cut the opener and say the point."
+  },
+  {
+   "name": "Significance filler vocabulary",
+   "regex": "(?i)\\b(?:landscape|journey|tapestry|realm|paradigm|synergy|holistic|robust|seamless(?:ly)?|transformative|groundbreaking|revolutionary|unlock(?:s|ed|ing)?|elevat(?:e|es|ed|ing)|empower(?:s|ed|ing)?)\\b",
+   "fix": "Say the concrete thing this word stands in for."
+  },
+  {
+   "name": "Not only X but also Y",
+   "regex": "(?i)\\bnot only\\b[^.\\n]{2,80}\\bbut (?:also )?\\b",
+   "fix": "Say both facts in plain order."
+  },
+  {
+   "name": "Trailing -ing clause",
+   "regex": "(?i),\\s+(?:highlighting|underscoring|emphasizing|showcasing|reflecting|symbolizing|contributing to|fostering|ensuring|illustrating)\\b",
+   "fix": "Cut the trailing clause; the fact stands alone."
+  },
+  {
+   "name": "Sycophantic opener",
+   "regex": "(?im)^\\s*(?:certainly|absolutely|of course|you're absolutely right)[!,.]",
+   "fix": "Start with the answer or the action."
+  },
+  {
+   "name": "Generic upbeat close",
+   "regex": "(?i)\\b(?:the future (?:looks|is) bright|exciting times (?:ahead|lie ahead)|only time will tell)\\b",
+   "fix": "End on a concrete next shot or action."
+  },
+  {
+   "name": "Whether-you're hook",
+   "regex": "(?i)\\bwhether you(?:'re| are)\\b",
+   "fix": "Name the one viewer this is for."
+  }
+ ]
+}
