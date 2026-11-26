@@ -88,6 +88,12 @@ The plan explains all of this. These four matter most:
 - **`flow/field-notes.md`** holds your lessons. The skill reads it first every time, and it overrides the built-in rules. Add to it with `/flow add <tip>`.
 - **`flow/flow-slop.json`** is the humanizer's word list. Put words you actually use under `"keep"` so they're never changed. Add new AI tells under `"words"` (swapped automatically) or `"structures"` (flagged for a rewrite).
 
+## What the humanizer catches (and what it doesn't)
+
+It catches common AI phrasing: stock words, hedges, filler openers and closers, uniform sentence rhythm, and prompts over the length Flow handles well. It also fixes what's mechanical (dashes, curly quotes, invisible characters).
+
+It doesn't catch every AI-sounding sentence. Most of the tone work is done by the model following the rewrite step in `flow/SKILL.md`. Read the final plan yourself before you post or share it.
+
 ## Other AI tools
 
 `flow/SKILL.md` is plain Markdown. Any agent that supports Agent Skills folders can use the `flow/` folder as it is. In a chat-only tool, paste `SKILL.md` in as instructions and run the humanizer yourself:

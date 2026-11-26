@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.2.0 (2026-11-26)
 
 - Humanizer checks for AI tone: stacked hedges, conclusion openers, filler vocabulary, "not only X but also Y", trailing "-ing" clauses, sycophantic openers, upbeat closers, "whether you're" hooks, and uniform sentence rhythm.
 - New human-tone step in the humanizer gate. It applies to all writing the skill produces, not only prompts.
