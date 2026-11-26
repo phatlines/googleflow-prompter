@@ -105,11 +105,8 @@ flow/
   flow-slop.json      the humanizer's word list
   field-notes.md      your lessons, read first every time
   agents/openai.yaml  name and description shown in Codex's skill list
-tests/                tests for the humanizer
 install.sh            installer for Claude Code and Codex
 ```
-
-Run the tests with `python3 -m unittest discover tests`.
 
 ## License
 

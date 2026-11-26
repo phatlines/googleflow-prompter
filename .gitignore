@@ -19,3 +19,6 @@ __pycache__/
 
 # your own video plans stay local
 my-plans/
+
+# humanizer tests: kept local, not part of the published skill
+tests/
